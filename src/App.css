@@ -1,38 +1,71 @@
 .App {
   text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+  background-color: #f4f7f6;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
 }
 
-.App-link {
-  color: #61dafb;
+.intro-card {
+  background-color: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  padding: 32px;
+  width: 90%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.profile-pic-placeholder {
+  width: 120px;
+  height: 120px;
+  background-color: #e9ecef;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  background-size: cover;
+  background-position: center;
+}
+
+.intro-card h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #343a40;
+}
+
+.info {
+  margin: 8px 0 24px 0;
+  font-size: 1rem;
+  color: #868e96;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  background-color: #dee2e6;
+  margin-bottom: 24px;
+}
+
+.section {
+  text-align: left;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.section h2 {
+  font-size: 1.2rem;
+  color: #495057;
+  margin-bottom: 12px;
+}
+
+.section p, .section ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: #495057;
+  line-height: 1.6;
 }
